@@ -40,9 +40,9 @@ export function OnboardingScreen({ onDone }: { onDone: () => void }) {
   };
 
   return (
-    <div className="relative min-h-screen overflow-hidden bg-funhub-soft">
-      <div className="pointer-events-none absolute -top-32 -right-24 h-96 w-96 rounded-full bg-brand-200/60 blur-3xl" />
-      <div className="pointer-events-none absolute -bottom-32 -left-24 h-96 w-96 rounded-full bg-amber-200/60 blur-3xl" />
+    <div className="relative min-h-screen overflow-hidden bg-funhub-soft dark:bg-ink-950">
+      <div className="pointer-events-none absolute -top-32 -right-24 h-96 w-96 rounded-full bg-brand-200/60 blur-3xl dark:bg-brand-900/30" />
+      <div className="pointer-events-none absolute -bottom-32 -left-24 h-96 w-96 rounded-full bg-amber-200/60 blur-3xl dark:bg-amber-900/30" />
 
       <div className="relative mx-auto flex min-h-screen max-w-2xl flex-col px-5 py-8">
         <div className="mb-6 flex justify-center animate-fade-in">
